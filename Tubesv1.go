@@ -1,5 +1,7 @@
 package main
 
+// Tugas WGTIK
+
 import (
 	"bufio"
 	"fmt"
